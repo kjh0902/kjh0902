@@ -11,7 +11,6 @@
 
 - Multimodal Large Language Models (MLLMs) & Vision-Language Models (VLMs)
 - Multimodal Reasoning & Model Alignment
-- Machine Unlearning
 - Computer Vision
 
 ## 💼 Experience
@@ -36,20 +35,16 @@
 
 **Multimodal Retrieval-Augmented Generation for Korean Cultural Visual Question Answering**  
 한국문화 멀티모달 질의응답을 위한 멀티모달 검색 증강 생성
-
-**Junhyung Kim** (co-first author), 곽혜진, 이신영, 이정빈  
 *Annual Conference on Human and Language Technology (HCLT 2026) · Poster*
-
 [Conference Program](https://sites.google.com/view/hclt2026/프로그램) · [Code](https://github.com/kjh0902/AIVQA)
 
 ## 🚀 Selected Projects
 
 ### [AIS Lab](https://sites.google.com/view/aishongik/home)
 
-| Project | Research Topic |
+| Project | Research Topic | 
 | --- | --- |
 | [PUD-DETR](https://github.com/kjh0902/pud_detr) | Positive-Unlabeled Deformable DETR for Object Detection under Incomplete Annotations |
-| CDFSOD | Cross-Domain Few-Shot Object Detection |
 | DOVA | Cross-Domain Few-Shot Learning |
 
 ### [BITAMIN](https://www.bitamin.ai.kr/)
@@ -69,7 +64,6 @@
 
 ## 🌐 Language Proficiency
 
-- Korean — Native
 - English — TOEIC 890/990
 
 ## 🛠️ Tech Stack
